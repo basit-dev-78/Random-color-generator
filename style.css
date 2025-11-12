@@ -1,0 +1,35 @@
+#color {
+    height: 100px;
+    width: 500px;
+    color: aqua;
+    background: black;
+    margin-top: 200px;
+    margin-left: 380px;
+}
+
+#btn {
+    height: 40px;
+    width: 400px;
+    background: rgb(255, 255, 255);
+    color: black;
+    margin-top: 3px;
+    margin-left: 430px;
+    font-weight: 800;
+    padding: 10px 20px;
+    border-radius: 0%;
+}
+#btn:hover {
+    height: 42px;
+    width: 402px;
+    background: rgb(213, 213, 25);
+    color: white;
+    margin-top: 3px;
+    margin-left: 430px;
+    font-weight: 400;
+}
+#body{
+transition: 0.5s;
+text-align: center;
+margin-top: 100px;
+}
+
